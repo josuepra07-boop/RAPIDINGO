@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "THvBhhDhdAg=",
+  "success": true,
+  "projectFilePath": "C:\\Desarrollo_JP\\Personal\\ProyectosPersonales\\RapidinGO\\backend\\services\\rp-transactions\\ms-transactions.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\josue.prada\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.11\\microsoft.aspnetcore.openapi.9.0.11.nupkg.sha512",
+    "C:\\Users\\josue.prada\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}

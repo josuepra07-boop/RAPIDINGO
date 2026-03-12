@@ -1,0 +1,63 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "backend", "backend", "{1AE8ACA6-933B-BF2A-3671-3E2EAC007D16}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "services", "services", "{3C755975-A7BD-44BC-C8F9-5B13F14529BF}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "rp-transactions", "rp-transactions", "{A71C4877-F944-B860-1E58-C43C29DC660B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ms-transactions", "backend\services\rp-transactions\ms-transactions.csproj", "{CD8DF2CF-2B29-41A4-AFE2-721711AA4E12}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "ms-notificacions-worker", "ms-notificacions-worker", "{9727DB09-4A22-7882-58F6-0872F802C540}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ms-notificaciones-worker", "backend\services\ms-notificacions-worker\ms-notificaciones-worker.csproj", "{4E48214B-2E51-42A4-94AA-85220E14FC97}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|Any CPU = Release|Any CPU
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CD8DF2CF-2B29-41A4-AFE2-721711AA4E12}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CD8DF2CF-2B29-41A4-AFE2-721711AA4E12}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CD8DF2CF-2B29-41A4-AFE2-721711AA4E12}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{CD8DF2CF-2B29-41A4-AFE2-721711AA4E12}.Debug|x64.Build.0 = Debug|Any CPU
+		{CD8DF2CF-2B29-41A4-AFE2-721711AA4E12}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{CD8DF2CF-2B29-41A4-AFE2-721711AA4E12}.Debug|x86.Build.0 = Debug|Any CPU
+		{CD8DF2CF-2B29-41A4-AFE2-721711AA4E12}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CD8DF2CF-2B29-41A4-AFE2-721711AA4E12}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CD8DF2CF-2B29-41A4-AFE2-721711AA4E12}.Release|x64.ActiveCfg = Release|Any CPU
+		{CD8DF2CF-2B29-41A4-AFE2-721711AA4E12}.Release|x64.Build.0 = Release|Any CPU
+		{CD8DF2CF-2B29-41A4-AFE2-721711AA4E12}.Release|x86.ActiveCfg = Release|Any CPU
+		{CD8DF2CF-2B29-41A4-AFE2-721711AA4E12}.Release|x86.Build.0 = Release|Any CPU
+		{4E48214B-2E51-42A4-94AA-85220E14FC97}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4E48214B-2E51-42A4-94AA-85220E14FC97}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4E48214B-2E51-42A4-94AA-85220E14FC97}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{4E48214B-2E51-42A4-94AA-85220E14FC97}.Debug|x64.Build.0 = Debug|Any CPU
+		{4E48214B-2E51-42A4-94AA-85220E14FC97}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{4E48214B-2E51-42A4-94AA-85220E14FC97}.Debug|x86.Build.0 = Debug|Any CPU
+		{4E48214B-2E51-42A4-94AA-85220E14FC97}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4E48214B-2E51-42A4-94AA-85220E14FC97}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4E48214B-2E51-42A4-94AA-85220E14FC97}.Release|x64.ActiveCfg = Release|Any CPU
+		{4E48214B-2E51-42A4-94AA-85220E14FC97}.Release|x64.Build.0 = Release|Any CPU
+		{4E48214B-2E51-42A4-94AA-85220E14FC97}.Release|x86.ActiveCfg = Release|Any CPU
+		{4E48214B-2E51-42A4-94AA-85220E14FC97}.Release|x86.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{3C755975-A7BD-44BC-C8F9-5B13F14529BF} = {1AE8ACA6-933B-BF2A-3671-3E2EAC007D16}
+		{A71C4877-F944-B860-1E58-C43C29DC660B} = {3C755975-A7BD-44BC-C8F9-5B13F14529BF}
+		{CD8DF2CF-2B29-41A4-AFE2-721711AA4E12} = {A71C4877-F944-B860-1E58-C43C29DC660B}
+		{9727DB09-4A22-7882-58F6-0872F802C540} = {3C755975-A7BD-44BC-C8F9-5B13F14529BF}
+		{4E48214B-2E51-42A4-94AA-85220E14FC97} = {9727DB09-4A22-7882-58F6-0872F802C540}
+	EndGlobalSection
+EndGlobal
